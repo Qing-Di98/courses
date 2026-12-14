@@ -41,7 +41,7 @@
 | :--- | :--- | :--- |
 | lab1 | lab1.1.asm、lab1.2.asm、lab11.coe、lab12.coe | RISC-V 汇编与机器码：斐波那契数列的 32 位实现与 64 位（高低双寄存器）实现，及对应 `.coe` 初始化文件 |
 | lab2 | ALU、RegFile、Top | 32 位 ALU、32×32 寄存器堆（双读单写、`x0` 恒为 0）与顶层模块，附测试平台 |
-| lab3 | CPU、Decoder、MUX1、PC、REGFILE | 简单单周期 CPU，支持 RV32I 基础指令 |
+| lab3 | CPU、Decoder、MUX1、PC、REGFILE、ALU | 简单单周期 CPU，支持 RV32I 基础指令；ALU 模块复用 lab2 的实现 |
 | lab4 | CPU | 完整单周期 CPU，单文件实现完整 RV32I 数据通路 |
 | lab5 | ALU、BRANCH、DECODER、MUX、MUX2、NPCMUX、PC、PipelineReg、RF、SLU | 无冒险流水线 CPU，模块化实现，停顿信号恒为 0 |
 | lab6 | CPU | 完整流水线 CPU，含前递（Forwarding）与段间控制（SegCtrl） |
