@@ -30,6 +30,7 @@
 │       ├── figures/               # 报告配图
 │       ├── starter/               # 课程起始代码（lab7）
 │       ├── scripts/               # 测试平台生成与批量测试脚本（lab7）
+│       ├── legacy/                # 早期迭代版本（lab7，仅作过程记录）
 │       └── report.md / report.pdf # 实验报告
 ├── hw/HW2…HW5.{md,pdf}            # 书面作业
 └── resources/                     # 第三方资料，来源见 SOURCES.md
