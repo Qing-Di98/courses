@@ -1,0 +1,13 @@
+Cache Performance Test Results - MODE=1
+========================================
+
+WAY=1 LRU: STATS|Hit=      2128|Miss=       872|Rate=70.93%|Cyc=     13636|Avg=4.55|PASS
+WAY=2 LRU: STATS|Hit=      2197|Miss=       803|Rate=73.23%|Cyc=     12934|Avg=4.31|PASS
+WAY=2 FIFO: STATS|Hit=      2195|Miss=       805|Rate=73.17%|Cyc=     12944|Avg=4.31|PASS
+WAY=2 Random: STATS|Hit=      2159|Miss=       841|Rate=71.97%|Cyc=     13220|Avg=4.41|PASS
+WAY=4 LRU: STATS|Hit=      2247|Miss=       753|Rate=74.90%|Cyc=     12306|Avg=4.10|PASS
+WAY=4 FIFO: STATS|Hit=      2246|Miss=       754|Rate=74.87%|Cyc=     12332|Avg=4.11|PASS
+WAY=4 Random: STATS|Hit=      2205|Miss=       795|Rate=73.50%|Cyc=     12624|Avg=4.21|PASS
+WAY=8 LRU: STATS|Hit=      2321|Miss=       679|Rate=77.37%|Cyc=     11318|Avg=3.77|PASS
+WAY=8 FIFO: STATS|Hit=      2320|Miss=       680|Rate=77.33%|Cyc=     11320|Avg=3.77|PASS
+WAY=8 Random: STATS|Hit=      2299|Miss=       701|Rate=76.63%|Cyc=     11356|Avg=3.79|PASS

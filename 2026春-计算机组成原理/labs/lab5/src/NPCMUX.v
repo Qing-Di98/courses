@@ -1,0 +1,7 @@
+module MUX3 #(parameter WIDTH=32)(
+    input      [WIDTH-1:0] src0, src1, src2,
+    input      [1:0]       sel,
+    output     [WIDTH-1:0] res
+);
+    assign res = sel[1] ? src2 : (sel[0] ? src1 : src0);
+endmodule
